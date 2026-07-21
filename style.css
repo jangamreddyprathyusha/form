@@ -1,0 +1,74 @@
+*{
+    margin: 0px;
+    padding: opx;
+    box-sizing: border-box;
+}
+body{
+    height: 590px;
+    background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkXt2Pyx_V1BncwxzHR5uQ6nLT50bPV0Uz8LjkqrUohw&s=10');
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.loginbox{
+    height: 350px;
+    width: 300px;
+    padding-left: 30px;
+    padding-top: 30px;
+    background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkXt2Pyx_V1BncwxzHR5uQ6nLT50bPV0Uz8LjkqrUohw&s=10');
+    background-position: center;
+    background-size: cover;
+    border-radius: 30px;
+    filter: brightness(90%);
+    position: absolute;
+    bottom: 120px;
+    left: 350px;
+}
+.rr{
+    height: 580px;
+    width: 500px;
+    background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9vCkDNtL7wL4I_D2nA1ytMFY5mhQ8ss8qAGu92pPvvg&s=10');
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.reg{
+    height: 540px;
+    width: 300px;
+    padding-left: 60px;
+    background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9vCkDNtL7wL4I_D2nA1ytMFY5mhQ8ss8qAGu92pPvvg&s=10');
+    background-position: center;
+    background-size: cover;
+    border-radius: 30px;
+    filter: brightness(90%);
+    position: absolute;
+    box-shadow: 5px 5px #3b3838;
+    bottom: 25px;
+    left: 350px;
+}
+.for{
+    height: 580px;
+    width: 500px;
+    background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9vCkDNtL7wL4I_D2nA1ytMFY5mhQ8ss8qAGu92pPvvg&s=10');
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.forgot{
+    height: 180px;
+    width: 350px;
+    padding-left: 30px;
+    background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9vCkDNtL7wL4I_D2nA1ytMFY5mhQ8ss8qAGu92pPvvg&s=10');
+    background-position: center;
+    background-size: cover;
+    border-radius: 30px;
+    filter: brightness(90%);
+    position: absolute;
+    box-shadow: 5px 5px #3b3838;
+    bottom: 230px;
+    left: 350px;
+}
+.ss{
+    height: 580px;
+    width: 500px;
+    background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgyloyNcrhDa7nkDLM72kRCx77lNnN-ebWMz4N9nHi8w&s=10');
+    background-size: cover;
+    background-repeat: no-repeat;
+}
